@@ -1,30 +1,55 @@
 {
   "latest": {
-    "date": "27-11-2026 22:43:35",
+    "date": "01-12-2026 02:32:33",
     "results": {
       "dolarOficial": {
-        "compra": "$1576,25",
-        "venta": "$1625"
+        "compra": "$1578",
+        "venta": "$1642"
       },
       "dolarBlue": {
         "compra": "$1644,15",
         "venta": "$1695"
       },
       "dolarTarjeta": {
-        "venta": "$2112,50"
+        "venta": "$2134,60"
       },
       "dolarMEP": {
-        "venta": "$1657,99"
+        "venta": "$1655,59"
       },
       "dolarCCL": {
-        "venta": "$1760,91"
+        "venta": "$1741,44"
       },
       "dolarMayorista": {
-        "venta": "$1605"
+        "venta": "$1610"
       }
     }
   },
   "historical": [
+    {
+      "date": "27-11-2026 22:43:35",
+      "results": {
+        "dolarOficial": {
+          "compra": "$1576,25",
+          "venta": "$1625"
+        },
+        "dolarBlue": {
+          "compra": "$1644,15",
+          "venta": "$1695"
+        },
+        "dolarTarjeta": {
+          "venta": "$2112,50"
+        },
+        "dolarMEP": {
+          "venta": "$1657,99"
+        },
+        "dolarCCL": {
+          "venta": "$1760,91"
+        },
+        "dolarMayorista": {
+          "venta": "$1605"
+        }
+      }
+    },
     {
       "date": "27-11-2026 20:14:14",
       "results": {
@@ -477,31 +502,6 @@
     },
     {
       "date": "16-11-2026 23:12:19",
-      "results": {
-        "dolarOficial": {
-          "compra": "$1515",
-          "venta": "$1579"
-        },
-        "dolarBlue": {
-          "compra": "$1552",
-          "venta": "$1600"
-        },
-        "dolarTarjeta": {
-          "venta": "$2052,70"
-        },
-        "dolarMEP": {
-          "venta": "$1575,08"
-        },
-        "dolarCCL": {
-          "venta": "$1720,04"
-        },
-        "dolarMayorista": {
-          "venta": "$1551"
-        }
-      }
-    },
-    {
-      "date": "16-11-2026 20:38:48",
       "results": {
         "dolarOficial": {
           "compra": "$1515",
