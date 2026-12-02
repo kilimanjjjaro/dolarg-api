@@ -1,30 +1,55 @@
 {
   "latest": {
-    "date": "01-12-2026 05:46:35",
+    "date": "02-12-2026 09:52:52",
     "results": {
       "dolarOficial": {
-        "compra": "$1578",
-        "venta": "$1642"
+        "compra": "$1590,80",
+        "venta": "$1640"
       },
       "dolarBlue": {
-        "compra": "$1644,15",
-        "venta": "$1695"
+        "compra": "$1615,05",
+        "venta": "$1665"
       },
       "dolarTarjeta": {
-        "venta": "$2134,60"
+        "venta": "$2132"
       },
       "dolarMEP": {
-        "venta": "$1655,59"
+        "venta": "$1657,79"
       },
       "dolarCCL": {
-        "venta": "$1741,44"
+        "venta": "$1785,70"
       },
       "dolarMayorista": {
-        "venta": "$1610"
+        "venta": "$1619,25"
       }
     }
   },
   "historical": [
+    {
+      "date": "01-12-2026 05:46:35",
+      "results": {
+        "dolarOficial": {
+          "compra": "$1578",
+          "venta": "$1642"
+        },
+        "dolarBlue": {
+          "compra": "$1644,15",
+          "venta": "$1695"
+        },
+        "dolarTarjeta": {
+          "venta": "$2134,60"
+        },
+        "dolarMEP": {
+          "venta": "$1655,59"
+        },
+        "dolarCCL": {
+          "venta": "$1741,44"
+        },
+        "dolarMayorista": {
+          "venta": "$1610"
+        }
+      }
+    },
     {
       "date": "01-12-2026 02:32:33",
       "results": {
@@ -477,31 +502,6 @@
     },
     {
       "date": "17-11-2026 22:26:37",
-      "results": {
-        "dolarOficial": {
-          "compra": "$1519",
-          "venta": "$1583"
-        },
-        "dolarBlue": {
-          "compra": "$1556,85",
-          "venta": "$1605"
-        },
-        "dolarTarjeta": {
-          "venta": "$2057,90"
-        },
-        "dolarMEP": {
-          "venta": "$1607,50"
-        },
-        "dolarCCL": {
-          "venta": "$1672,14"
-        },
-        "dolarMayorista": {
-          "venta": "$1552"
-        }
-      }
-    },
-    {
-      "date": "17-11-2026 19:46:44",
       "results": {
         "dolarOficial": {
           "compra": "$1519",
