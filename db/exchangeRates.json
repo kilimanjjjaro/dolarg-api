@@ -1,30 +1,55 @@
 {
   "latest": {
-    "date": "09-12-2026 00:57:59",
+    "date": "10-12-2026 02:28:58",
     "results": {
       "dolarOficial": {
-        "compra": "$1595,65",
-        "venta": "$1645"
+        "compra": "$1600",
+        "venta": "$1650"
       },
       "dolarBlue": {
-        "compra": "$1640",
-        "venta": "$1660"
+        "compra": "$1655",
+        "venta": "$1675"
       },
       "dolarTarjeta": {
-        "venta": "$2138,50"
+        "venta": "$2145"
       },
       "dolarMEP": {
-        "venta": "$1657,04"
+        "venta": "$1657,38"
       },
       "dolarCCL": {
-        "venta": "$1749,76"
+        "venta": "$1747,21"
       },
       "dolarMayorista": {
-        "venta": "$1621"
+        "venta": "$1625"
       }
     }
   },
   "historical": [
+    {
+      "date": "09-12-2026 00:57:59",
+      "results": {
+        "dolarOficial": {
+          "compra": "$1595,65",
+          "venta": "$1645"
+        },
+        "dolarBlue": {
+          "compra": "$1640",
+          "venta": "$1660"
+        },
+        "dolarTarjeta": {
+          "venta": "$2138,50"
+        },
+        "dolarMEP": {
+          "venta": "$1657,04"
+        },
+        "dolarCCL": {
+          "venta": "$1749,76"
+        },
+        "dolarMayorista": {
+          "venta": "$1621"
+        }
+      }
+    },
     {
       "date": "08-12-2026 22:10:45",
       "results": {
@@ -497,31 +522,6 @@
         },
         "dolarMayorista": {
           "venta": "$1593"
-        }
-      }
-    },
-    {
-      "date": "24-11-2026 01:07:32",
-      "results": {
-        "dolarOficial": {
-          "compra": "$1548",
-          "venta": "$1642"
-        },
-        "dolarBlue": {
-          "compra": "$1624,75",
-          "venta": "$1675"
-        },
-        "dolarTarjeta": {
-          "venta": "$2134,60"
-        },
-        "dolarMEP": {
-          "venta": "$1701,05"
-        },
-        "dolarCCL": {
-          "venta": "$1726,16"
-        },
-        "dolarMayorista": {
-          "venta": "$1580"
         }
       }
     }
