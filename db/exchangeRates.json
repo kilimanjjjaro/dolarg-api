@@ -1,6 +1,6 @@
 {
   "latest": {
-    "date": "31-12-2026 20:57:23",
+    "date": "01-01-2027 18:35:46",
     "results": {
       "dolarOficial": {
         "compra": "$1605",
@@ -25,6 +25,31 @@
     }
   },
   "historical": [
+    {
+      "date": "31-12-2026 20:57:23",
+      "results": {
+        "dolarOficial": {
+          "compra": "$1605",
+          "venta": "$1655"
+        },
+        "dolarBlue": {
+          "compra": "$1695",
+          "venta": "$1715"
+        },
+        "dolarTarjeta": {
+          "venta": "$2151,50"
+        },
+        "dolarMEP": {
+          "venta": "$1662,32"
+        },
+        "dolarCCL": {
+          "venta": "$1762,29"
+        },
+        "dolarMayorista": {
+          "venta": "$1630"
+        }
+      }
+    },
     {
       "date": "31-12-2026 18:12:57",
       "results": {
@@ -497,31 +522,6 @@
         },
         "dolarMayorista": {
           "venta": "$1624"
-        }
-      }
-    },
-    {
-      "date": "17-12-2026 19:37:36",
-      "results": {
-        "dolarOficial": {
-          "compra": "$1595",
-          "venta": "$1645"
-        },
-        "dolarBlue": {
-          "compra": "$1675",
-          "venta": "$1695"
-        },
-        "dolarTarjeta": {
-          "venta": "$2138,50"
-        },
-        "dolarMEP": {
-          "venta": "$1651,73"
-        },
-        "dolarCCL": {
-          "venta": "$1741,97"
-        },
-        "dolarMayorista": {
-          "venta": "$1619"
         }
       }
     }
